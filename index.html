@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Capincêndio</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>    
+    <div class="game-container">
+          <canvas id="canvas-do-jogo" width="1056" height="594"><img src="sprites/fundoCapi.png"></canvas>
+    </div>
+
+    
+    <div id="startModal">
+      <p class="titulo-modal"><img id="logo" src="sprites/logo_capincendi_warp1.png"></p>
+        <button id="playButton" class="MenuButton"></button><br>
+        <button id="howToButton" class="MenuButton"></button>
+      <div class="highscore">
+        <b>Highscore: <span id="highscore">0</span> pontos</b>
+      </div>
+    </div>
+
+    <div id="comoJogarModal">
+      <button id="menu" class="MenuButton"></button>
+    </div>
+    
+    <div id="placar">
+      Pontuação: <span id="pontos">0</span>
+    </div>
+
+    <div id="cronometro">
+      Tempo Restante: <span id="tempoRestante">60</span> segundos
+    </div>
+
+
+    <audio id="song" controls style="display:none;">
+      <source src="audio/capybara.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="scripts/start_game.js"></script>
+    <script src="scripts/gameloop.js"></script>
+    <script src="scripts/handlers.js"></script>
+    <script src="scripts/inputs.js"></script>
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/colisions.js"></script>
+    <script src="scripts/assets.js"></script>
+
+
+
+  </body>
+</html>
